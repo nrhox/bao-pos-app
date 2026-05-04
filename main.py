@@ -9,6 +9,7 @@ from receipt_screen import ReceiptScreen
 class KasirApp(App):
     BINDINGS = [
         ("q", "quit", "Keluar"),
+        ("ctrl+q", "quit", "Keluar"),
         ("+", "add_qty", "Tambah Item"),
         ("-", "remove_item", "Kurangi Item"),
         ("ctrl+s", "show_receipt", "Cetak struk"),
