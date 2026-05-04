@@ -2,8 +2,8 @@ from textual.screen import ModalScreen
 from datetime import datetime
 from textual.containers import Vertical, Center
 from textual.widgets import Static, Button
-from utils import currency
-from constants import CONFIG
+from src.utils import currency
+from src.constants import CONFIG
 
 
 class ReceiptScreen(ModalScreen):

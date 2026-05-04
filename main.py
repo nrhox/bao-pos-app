@@ -1,9 +1,9 @@
 from textual.app import App
 from textual.widgets import Header, Footer, DataTable, Static, Input, Button
 from textual.containers import Vertical, Horizontal
-from constants import CONFIG, PPN_RATE, PRODUCT_MAP
-from utils import calculate_totals, currency
-from receipt_screen import ReceiptScreen
+from src.constants import CONFIG, PPN_RATE, PRODUCT_MAP
+from src.utils import calculate_totals, currency
+from src.receipt_screen import ReceiptScreen
 
 
 class KasirApp(App):

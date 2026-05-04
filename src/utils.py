@@ -1,4 +1,4 @@
-from constants import DISCOUNT_RULES, PPN_RATE
+from src.constants import DISCOUNT_RULES, PPN_RATE
 
 
 def currency(amount: int) -> str:
