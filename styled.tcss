@@ -1,0 +1,74 @@
+.card-product {
+    width: 50%;
+    border: $primary;
+    padding: 1;
+    margin: 0 1;
+}
+.right-panel {
+    width: 50%;
+}
+.card-cart {
+    border: $accent;
+    padding: 1;
+    margin: 0 1;
+    max-height: 70%;
+}
+.container {
+    width: 50%;
+}
+.card-info {
+    border: $success;
+    padding: 1;
+    margin: 0 1;
+}
+.info-bar {
+    height: 1;
+}
+.label-info {
+  width: 1fr;
+  color: $warning;
+}
+.value-info {
+    width: auto;
+    text-style: bold;
+    color: white;
+}
+.card-summary {
+  border: $error;
+  padding: 0 1;
+  margin: 0 1;
+  height: auto;
+}
+.card-payment {
+  border: $error;
+  height: auto;
+}
+
+.button-action {
+  width: 100%;
+}
+
+#button-reset {
+    margin: 1 0 0 0;
+}
+
+ReceiptScreen {
+    align: center middle;
+    background: rgba(0, 0, 0, 0.5)
+}
+
+#receipt-container {
+    width: 36;
+    height: auto;
+    background: #fdfdfd;
+    color: black;
+    border: double white;
+}
+
+#receipt-text {
+    margin-bottom: 1;
+}
+
+#close-button {
+    width: 100%;
+}
